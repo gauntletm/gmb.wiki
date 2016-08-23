@@ -4,9 +4,9 @@
 * save gmb.sh in ~/bin/
 * make it executable: **$ chmod 774 gmb.sh**
 * if needed, add ~/bin/ to your $PATH: **$ export PATH=$PATH:$HOME/bin**
+* save gmbrc (see below) in ~/.config/gmb/ and set it up according to the comments
 
 ## gmbrc
-save this file in in ~/.config/gmb/
 
     # blog title
     blgt=""
