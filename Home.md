@@ -2,8 +2,8 @@
 
 ## How to install
 * save gmb.sh in ~/bin/
-* make it executable: $ chmod 774 gmb.sh
-* if needed, add ~/bin/ to your $PATH
+* make it executable: **$ chmod 774 gmb.sh**
+* if needed, add ~/bin/ to your $PATH: **$ export PATH=$PATH:$HOME/bin**
 
 ## gmbrc
 save this file in in ~/.config/gmb/
